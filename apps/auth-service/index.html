@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auth Service | Sign-in &amp; Access Management</title>
+    <meta name="description" content="A guide to Auth Service: sign in to connected applications, activate your account, review consent, and manage tenant access." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Amit Gaur" />
+    <link rel="canonical" href="https://apps.agaur.dev/apps/auth-service/" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://apps.agaur.dev/apps/auth-service/" />
+    <meta property="og:title" content="Auth Service | Sign-in &amp; Access Management" />
+    <meta property="og:description" content="Sign-in, account activation, application consent, and access management for teams and their applications." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Apps by Amit Gaur" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Auth Service | Sign-in &amp; Access Management" />
+    <meta name="twitter:description" content="Learn how to sign in, activate your account, review application access, and manage your organization." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Auth Service",
+        "description": "Authentication and tenant access management for connected applications.",
+        "operatingSystem": "Web",
+        "applicationCategory": "BusinessApplication",
+        "url": "https://apps.agaur.dev/apps/auth-service/",
+        "author": { "@type": "Person", "name": "Amit Gaur" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://apps.agaur.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://apps.agaur.dev/apps/" },
+          { "@type": "ListItem", "position": 3, "name": "Auth Service", "item": "https://apps.agaur.dev/apps/auth-service/" }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="app-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <img src="icon.svg" alt="Auth Service icon" width="96" height="96" />
+      <h1>Auth Service</h1>
+      <p>Sign in to your applications. Review what they can access. Manage who belongs to your team.</p>
+    </header>
+
+    <nav aria-label="Page sections">
+      <a href="/apps/">← All Apps</a>
+      <a href="#about">About</a>
+      <a href="#getting-started">Getting Started</a>
+      <a href="#account">Your Account</a>
+      <a href="#tenant-administration">Tenant Administration</a>
+      <a href="#data">Your Data</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <main id="main" class="container" tabindex="-1">
+      <section id="about" class="section">
+        <h2>About Auth Service</h2>
+        <p>
+          Auth Service provides a shared place to sign in and approve access for connected
+          applications. Organizations, called <strong>tenants</strong>, manage their own members,
+          applications, roles, and permissions. Your access depends on your membership in each organization.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <h3>Application sign-in</h3>
+            <p>Start in your application, sign in with your account, and return to the application after authorization.</p>
+          </div>
+          <div class="feature">
+            <h3>Account activation</h3>
+            <p>Use an activation link to choose your password and complete your account setup.</p>
+          </div>
+          <div class="feature">
+            <h3>Review access</h3>
+            <p>See which application is asking for access and review the requested permissions before approving or denying.</p>
+          </div>
+          <div class="feature">
+            <h3>Organization membership</h3>
+            <p>Keep access specific to each organization, with separate memberships and tenant administrator responsibilities.</p>
+          </div>
+          <div class="feature">
+            <h3>Roles and permissions</h3>
+            <p>Tenant administrators define application roles and assign permissions to give members the access they need.</p>
+          </div>
+          <div class="feature">
+            <h3>Account recovery</h3>
+            <p>Use a password recovery link to choose a new password and regain access to your account.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="getting-started" class="section">
+        <h2>Getting Started</h2>
+        <div class="notice">
+          <strong class="notice-title">Start from the application you want to use.</strong>
+          The sign-in and consent pages need an authorization request from that application.
+          Opening the consent page on its own does not start a sign-in flow.
+        </div>
+        <ol>
+          <li>Open your connected application and choose its <strong>Sign in</strong> option.</li>
+          <li>On the Auth Service sign-in page, enter your account email and password.</li>
+          <li>Review the application name and the access it requests on the consent screen.</li>
+          <li>Choose <strong>Approve</strong> to continue, or <strong>Deny</strong> if you do not want to grant access.</li>
+          <li>After approval, you are redirected back to the application.</li>
+        </ol>
+        <p>No browser extension is required. You need an existing account and any membership required by the application.</p>
+        <p>If you need an account or access to an organization, contact that organization's tenant administrator.</p>
+      </section>
+
+      <section id="account" class="section">
+        <h2>Your Account</h2>
+        <h3>Activate your account</h3>
+        <ol>
+          <li>Open the complete activation link supplied through your account setup process.</li>
+          <li>Enter a new password of at least <strong>15 characters</strong> and confirm it.</li>
+          <li>Submit the form and wait for the <strong>Account activated</strong> message.</li>
+          <li>Return to your application and start sign-in again.</li>
+        </ol>
+        <p>Activation links are personal. Do not forward them or post them in support messages.</p>
+        <h3>Recover your password</h3>
+        <p>
+          Request recovery through your application's account recovery process or contact your
+          tenant administrator. When you receive a recovery link, open it, enter and confirm your new
+          password, then return to your application to sign in again.
+        </p>
+        <h3>Confirm an email change</h3>
+        <p>
+          When an email change is requested, use the confirmation link sent to the new address.
+          The confirmation page shows <strong>Email updated</strong> when the change succeeds.
+          If you did not request the change, contact your tenant administrator.
+        </p>
+        <div class="notice">
+          <strong class="notice-title">Email delivery depends on the service configuration.</strong>
+          If a link does not arrive, check your spam folder and contact your tenant administrator.
+          This guide does not send activation or recovery emails.
+        </div>
+      </section>
+
+      <section id="tenant-administration" class="section">
+        <h2>Tenant Administration</h2>
+        <p>
+          A tenant administrator manages access within their assigned organization. An active
+          administrator membership is required; signing in or activating an account does not
+          automatically give you these permissions.
+        </p>
+        <h3>Manage your organization</h3>
+        <ol>
+          <li>Sign in to the administration dashboard and select your organization from <strong>Your Tenants</strong>.</li>
+          <li>Open <strong>Applications</strong> to manage your organization's applications, roles, permissions, and member role assignments.</li>
+          <li>Open <strong>Members</strong> to review existing memberships and suspend, reactivate, or remove access as permitted.</li>
+          <li>Open <strong>API Resources</strong> to manage your organization's APIs and their access scopes.</li>
+          <li>Use an application's <strong>OAuth Clients</strong> tab to configure its sign-in integration with your developer.</li>
+          <li>Review <strong>Audit Log</strong> for recorded activity within your organization.</li>
+        </ol>
+        <p>
+          Assign only the roles each member needs. Your tenant administrator role applies to your
+          organization; it does not grant access to other organizations. If your organization is
+          missing from the list, contact support to check your membership.
+        </p>
+      </section>
+
+      <section id="data" class="section">
+        <h2>Your Data &amp; Access</h2>
+        <p>
+          Auth Service processes account information and authorization requests on its server.
+          Unlike the browser extensions listed on this site, it is not a tool that operates entirely on your device.
+        </p>
+        <ul>
+          <li><strong>Account information:</strong> the service stores account details and password hashes for authentication.</li>
+          <li><strong>Access records:</strong> tenant memberships, roles, permissions, and audit records support access management.</li>
+          <li><strong>Browser session:</strong> the sign-in interface uses browser session storage for login tokens.</li>
+          <li><strong>Connected applications:</strong> tokens and permitted identity information are supplied according to the application's configuration and authorization checks.</li>
+        </ul>
+        <p>
+          Contact the service operator or your organization for questions about retention, account
+          removal, or how a connected application uses your information.
+        </p>
+      </section>
+
+      <section id="support" class="section">
+        <h2>Troubleshooting &amp; Support</h2>
+        <h3>“Missing interaction handle”</h3>
+        <p>
+          This means the consent page does not have an authorization request to continue.
+          Return to the application you were trying to use and choose <strong>Sign in</strong> again.
+          Do not bookmark or reuse a consent URL.
+        </p>
+        <h3>Invalid or expired link</h3>
+        <p>
+          Request a new activation or recovery link and open the complete, most recent link.
+          If the activation page offers a resend option, use it. Otherwise, contact your tenant administrator.
+        </p>
+        <h3>Sign-in fails or requests are temporarily blocked</h3>
+        <p>
+          Check your email and password. If you have made repeated attempts, wait before trying again.
+          Contact your tenant administrator if the problem persists; do not keep submitting the same request.
+        </p>
+        <h3>No tenants or access denied</h3>
+        <p>
+          Ask your tenant administrator to check your membership status and application roles.
+          An account can be valid without having access to a particular organization or application.
+        </p>
+        <h3>Report a problem</h3>
+        <p>Email <a href="mailto:lucamit@gmail.com">lucamit@gmail.com</a> with:</p>
+        <ul>
+          <li>The application you were using and the action you attempted.</li>
+          <li>The error message and the approximate time it happened.</li>
+          <li>Your browser name and version.</li>
+        </ul>
+        <p>Do not include passwords, tokens, client secrets, activation links, or unredacted account screenshots.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Auth Service by Amit Gaur &mdash; <a href="mailto:lucamit@gmail.com">lucamit@gmail.com</a></p>
+    </footer>
+  </body>
+</html>

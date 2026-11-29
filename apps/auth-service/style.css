@@ -1,0 +1,52 @@
+:root {
+  --theme-color: #0f766e;
+  --theme-heading: #115e59;
+  --theme-header: linear-gradient(135deg, #134e4a, #0f766e);
+  --theme-border: #ccfbf1;
+  --theme-notice: #f0fdfa;
+  --theme-button: #0f766e;
+  --theme-button-hover: #115e59;
+  --theme-button-active: #134e4a;
+  --theme-shadow: 15, 118, 110;
+}
+
+.section {
+  scroll-margin-top: 100px;
+}
+
+.section table {
+  table-layout: fixed;
+}
+
+.section table th:first-child {
+  width: 30%;
+}
+
+caption {
+  text-align: left;
+  font-size: 0.85rem;
+  color: #5f6368;
+  margin-bottom: 8px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 200;
+  padding: 8px 16px;
+  background: #fff;
+  border: 2px solid var(--theme-color);
+  border-radius: 8px;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  .section {
+    scroll-margin-top: 160px;
+  }
+}
