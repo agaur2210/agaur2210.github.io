@@ -14,21 +14,6 @@
   scroll-margin-top: 100px;
 }
 
-.section table {
-  table-layout: fixed;
-}
-
-.section table th:first-child {
-  width: 30%;
-}
-
-caption {
-  text-align: left;
-  font-size: 0.85rem;
-  color: #5f6368;
-  margin-bottom: 8px;
-}
-
 .skip-link {
   position: fixed;
   top: 8px;
@@ -49,4 +34,69 @@ caption {
   .section {
     scroll-margin-top: 160px;
   }
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin: 24px 0 12px;
+}
+
+.hero-actions .hero-primary {
+  background: #fff;
+  color: #115e59;
+  margin: 0;
+}
+
+.hero-actions .hero-primary:hover {
+  background: #ccfbf1;
+}
+
+.hero-secondary {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hero-actions a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+
+.app-page header .hero-note {
+  font-size: 0.85rem;
+}
+
+.faq {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 18px 0;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #202124;
+}
+
+.faq summary:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 4px;
+}
+
+.faq p {
+  margin: 12px 0 0;
 }
