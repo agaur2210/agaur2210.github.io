@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>License Service | Software Licensing &amp; Activation</title>
+    <meta name="description" content="Free software licensing for your applications. Issue license keys, activate seats, gate features, and verify signed license tokens offline. Includes an admin web app. Contact Amit Gaur to get started." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Amit Gaur" />
+    <link rel="canonical" href="https://apps.agaur.dev/apps/license-service/" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://apps.agaur.dev/apps/license-service/" />
+    <meta property="og:title" content="License Service | Software Licensing &amp; Activation" />
+    <meta property="og:description" content="Issue, activate, and verify license keys for your software, with signed tokens your app can check offline." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Apps by Amit Gaur" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="License Service | Software Licensing &amp; Activation" />
+    <meta name="twitter:description" content="License keys, seat limits, feature gating, and offline-verifiable tokens. Free to use; contact Amit Gaur to get started." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "License Service",
+        "description": "Software licensing service and admin web app: license keys, activation, seat limits, feature gating, and signed tokens.",
+        "operatingSystem": "Web",
+        "applicationCategory": "BusinessApplication",
+        "url": "https://apps.agaur.dev/apps/license-service/",
+        "author": { "@type": "Person", "name": "Amit Gaur" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://apps.agaur.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://apps.agaur.dev/apps/" },
+          { "@type": "ListItem", "position": 3, "name": "License Service", "item": "https://apps.agaur.dev/apps/license-service/" }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="app-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <img src="icon.svg" alt="License Service icon" width="96" height="96" />
+      <span class="hero-badge">Free to use</span>
+      <h1>License Service</h1>
+      <p>Issue license keys, control who can use your software, and check entitlements without building a licensing system yourself.</p>
+      <div class="hero-actions">
+        <a class="install-button hero-primary" href="mailto:lucamit@gmail.com?subject=Get%20started%20with%20License%20Service&amp;body=Hi%20Amit%2C%0A%0AI%20would%20like%20to%20get%20started%20with%20License%20Service.%0A%0AMy%20name%3A%0AOrganization%20or%20project%3A%0AThe%20application%20I%20want%20to%20license%3A%0AHow%20I%20plan%20to%20sell%20or%20distribute%20it%3A%0A%0AThanks%21">Get started →</a>
+        <a class="hero-secondary" href="#features">Explore features</a>
+      </div>
+      <p class="hero-note">Get started by email with Amit Gaur.</p>
+    </header>
+
+    <nav aria-label="Page sections">
+      <a href="/apps/">← All Apps</a>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#admin-app">Admin App</a>
+      <a href="#integration">Integration</a>
+      <a href="#sign-in">Sign-in &amp; Access</a>
+      <a href="#getting-started">Get Started</a>
+      <a href="#questions">Questions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main" class="container" tabindex="-1">
+      <section id="features" class="section">
+        <h2>Licensing for the software you ship</h2>
+        <p>
+          License Service handles the parts of licensing that are easy to get wrong: key generation,
+          activation limits, expiry, and tamper-resistant proof of what a customer is entitled to.
+          Register your application, define its features, and issue keys to your customers.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <h3>License keys</h3>
+            <p>Issue keys per application with an optional customer email, expiry date, seat limit, and feature set. Revoke a key when access should end.</p>
+          </div>
+          <div class="feature">
+            <h3>Activation &amp; seat limits</h3>
+            <p>Customers activate a key on a machine or with their email. Seat limits are enforced at activation, and seats can be freed and moved to a new device.</p>
+          </div>
+          <div class="feature">
+            <h3>Feature gating</h3>
+            <p>Define features and plans for each application so your software can switch capabilities on or off according to what a key includes.</p>
+          </div>
+          <div class="feature">
+            <h3>Signed tokens, checked offline</h3>
+            <p>Activation returns a token signed with RSA and bound to the activating machine or user. Your app verifies it locally using a public key.</p>
+          </div>
+          <div class="feature">
+            <h3>Subscriptions &amp; one-time purchases</h3>
+            <p>Mark keys as subscription or one-time. Tokens are short-lived, so your app checks in periodically even for perpetual keys.</p>
+          </div>
+          <div class="feature">
+            <h3>Protected by design</h3>
+            <p>Keys are stored only as hashes and shown once when issued. Public endpoints are rate limited, and management actions require an authorized sign-in.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section">
+        <h2>From issued key to verified feature</h2>
+        <ol>
+          <li><strong>Issue:</strong> your backend or the admin app creates a key. The plain-text key is shown once, so pass it to your customer straight away.</li>
+          <li><strong>Activate:</strong> the customer enters the key in your app. Your app sends it with a machine fingerprint or email and receives a signed token.</li>
+          <li><strong>Verify:</strong> on each launch your app checks the token signature, expiry, and identifier locally, with no network call.</li>
+          <li><strong>Renew:</strong> when the token expires, your backend requests a fresh one. This is the periodic online check.</li>
+        </ol>
+        <div class="notice">
+          <strong class="notice-title">Revocation is not instant.</strong>
+          Revoking a key stops new tokens, but a token already issued stays valid until it expires.
+          Choose a token lifetime that matches how quickly you need access to end.
+        </div>
+      </section>
+
+      <section id="admin-app" class="section">
+        <h2>An admin app for the day-to-day</h2>
+        <p>
+          The License Service admin app is a web interface, and it also runs as an iOS and Android
+          app built from the same code. Use it to manage your licensing without calling the API by hand.
+        </p>
+        <ul>
+          <li><strong>Organizations:</strong> create and review the organizations that own your applications.</li>
+          <li><strong>Applications:</strong> register an application, set its token lifetime, and define its features.</li>
+          <li><strong>Plans:</strong> group features into plans to reuse across keys.</li>
+          <li><strong>License keys:</strong> search keys, issue new ones, view activations, revoke a key, or reissue a token.</li>
+        </ul>
+      </section>
+
+      <section id="integration" class="section">
+        <h2>Integrating your application</h2>
+        <p>
+          Integration is a few HTTPS calls. License Service exposes a versioned JSON API, and you
+          decide which calls come from your backend and which from the installed application.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <h3>Your backend</h3>
+            <p>Issues keys, revokes them, frees seats, and reissues tokens, using credentials with the matching access. Keep these calls off customer devices.</p>
+          </div>
+          <div class="feature">
+            <h3>Your application</h3>
+            <p>Activates a key and validates it. These endpoints need no sign-in and are rate limited. It then verifies the signed token offline.</p>
+          </div>
+          <div class="feature">
+            <h3>Your token check</h3>
+            <p>Read the application's public key once and cache it. Confirm the signature, the expiry, that the identifier matches this device or user, then gate features from the token.</p>
+          </div>
+        </div>
+        <p>
+          A token carries the application, enabled features, seat limit, purchase type, the identifier
+          it was issued to, and its issue and expiry times. Each activation is bound to one identifier,
+          so a token copied to another device will not match.
+        </p>
+      </section>
+
+      <section id="sign-in" class="section">
+        <h2>Sign-in and access control</h2>
+        <p>
+          License Service uses <a href="https://apps.agaur.dev/apps/auth-service/">Auth Service</a> for sign-in. The admin
+          app signs users in with OAuth 2.0 and PKCE, and API requests carry an access token that
+          License Service validates.
+        </p>
+        <ul>
+          <li><strong>Manage:</strong> full control of organizations, applications, plans, and keys.</li>
+          <li><strong>Read:</strong> view-only access, useful for support or reporting.</li>
+          <li><strong>Keys:</strong> issue, revoke, and reissue keys only, suited to a backend service that sells your software.</li>
+        </ul>
+        <div class="notice">
+          <strong class="notice-title">Access stays within your organization.</strong>
+          Management requests need a signed-in identity tied to a tenant, so your licensing data is not mixed with another organization's.
+        </div>
+      </section>
+
+      <section id="getting-started" class="section">
+        <h2>Free to use. Start with a conversation.</h2>
+        <p>
+          Shipping software you want to license? Tell me about it and how you plan to distribute it,
+          and we can discuss getting you set up.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <h3>1. Tell me about your software</h3>
+            <p>Share what you build, whether licenses are per machine or per user, and whether you sell subscriptions or one-time licenses.</p>
+          </div>
+          <div class="feature">
+            <h3>2. Plan your licensing</h3>
+            <p>Decide on features, plans, seat limits, and how long tokens should last before an online check.</p>
+          </div>
+          <div class="feature">
+            <h3>3. Connect &amp; try it</h3>
+            <p>Once access is arranged, register your application, issue a test key, and activate it from your app.</p>
+          </div>
+        </div>
+        <a class="install-button" href="mailto:lucamit@gmail.com?subject=Get%20started%20with%20License%20Service&amp;body=Hi%20Amit%2C%0A%0AI%20would%20like%20to%20get%20started%20with%20License%20Service.%0A%0AMy%20name%3A%0AOrganization%20or%20project%3A%0AThe%20application%20I%20want%20to%20license%3A%0AHow%20I%20plan%20to%20sell%20or%20distribute%20it%3A%0A%0AThanks%21">Get started — free →</a>
+        <p class="install-note">Opens a prefilled email to lucamit@gmail.com. Review the message and send it from your email app.</p>
+      </section>
+
+      <section id="questions" class="section">
+        <h2>A few things to know</h2>
+        <details class="faq">
+          <summary>Is License Service free to use?</summary>
+          <p>Yes. Contact me to discuss your project and arrange access. Getting started is handled by email.</p>
+        </details>
+        <details class="faq">
+          <summary>Does Get started create an account or license keys?</summary>
+          <p>No. It opens an email draft addressed to me. The button does not create an account, an organization, or any keys.</p>
+        </details>
+        <details class="faq">
+          <summary>Does my app need an internet connection?</summary>
+          <p>Only occasionally. Verifying a token needs no network. Your app goes online to activate a key and to renew the token once it expires. The lifetime is set per application, and the default is 7 days.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I license by machine and by user?</summary>
+          <p>Yes. A key uses either a machine identifier, such as a hardware fingerprint or hostname, or an email identifier that must match the address the key was issued to.</p>
+        </details>
+        <details class="faq">
+          <summary>Can a customer lose their key?</summary>
+          <p>The plain-text key is displayed only when it is issued, and the service keeps only a hash. Store or deliver it right away. If it is lost, issue a replacement.</p>
+        </details>
+        <details class="faq">
+          <summary>What information does the service handle?</summary>
+          <p>License Service stores organizations, applications, features, key hashes, activation identifiers such as machine fingerprints or emails, and audit records on its server. Contact me about data handling or your organization's requirements.</p>
+        </details>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Let's talk about your software</h2>
+        <p>
+          I'm Amit Gaur, the developer of License Service. If you want to get started, have a feature
+          question, or need help understanding how it could fit your product, send me a message.
+        </p>
+        <a class="install-button" href="mailto:lucamit@gmail.com?subject=Question%20about%20License%20Service&amp;body=Hi%20Amit%2C%0A%0AI%20have%20a%20question%20about%20License%20Service%3A%0A%0A">Contact me →</a>
+        <p class="install-note">Opens your email app. Nothing is sent automatically.</p>
+        <p>Prefer to write directly? Email <a href="mailto:lucamit@gmail.com">lucamit@gmail.com</a>.</p>
+        <p>Include a short description of your project. Please leave out passwords, tokens, license keys, and other credentials.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>License Service by Amit Gaur &mdash; <a href="mailto:lucamit@gmail.com">lucamit@gmail.com</a></p>
+    </footer>
+  </body>
+</html>

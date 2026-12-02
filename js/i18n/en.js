@@ -59,6 +59,7 @@ var lang_en = {
   app_btaf_desc: 'Chrome extension — auto-fills BambooHR time-clock entries from a saved weekly schedule with a single click.',
   app_eg_desc:   'Chrome / Edge / Safari extension — coloured border, banner, and tab prefix that visually distinguishes environments; popup toggles let you override each indicator per-session without opening Settings.',
   app_auth_desc: 'Web service — sign-in, account activation, application consent, and access management for teams and their applications.',
+  app_license_desc: 'Web service — license keys, activation, seat limits, and offline-verifiable tokens for your software, with an admin app.',
   view_details: 'View details →',
 
   // Certs

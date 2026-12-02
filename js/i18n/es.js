@@ -59,6 +59,7 @@ var lang_es = {
   app_btaf_desc: 'Extensión de Chrome — rellena automáticamente las entradas de tiempo en BambooHR desde un horario semanal guardado con un solo clic.',
   app_eg_desc:   'Extensión para Chrome / Edge / Safari — borde de color, banner y prefijo de pestaña que distingue visualmente los entornos; los controles del popup permiten desactivar indicadores por sesión sin abrir ajustes.',
   app_auth_desc: 'Servicio web — inicio de sesión, activación de cuentas, consentimiento de aplicaciones y gestión de acceso para equipos y sus aplicaciones.',
+  app_license_desc: 'Servicio web — claves de licencia, activación, límites de puestos y tokens verificables sin conexión para tu software, con una app de administración.',
   view_details: 'Ver detalles →',
 
   // Certs

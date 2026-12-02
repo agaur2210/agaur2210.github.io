@@ -1,0 +1,102 @@
+:root {
+  --theme-color: #4338ca;
+  --theme-heading: #3730a3;
+  --theme-header: linear-gradient(135deg, #312e81, #4338ca);
+  --theme-border: #e0e7ff;
+  --theme-notice: #eef2ff;
+  --theme-button: #4338ca;
+  --theme-button-hover: #3730a3;
+  --theme-button-active: #312e81;
+  --theme-shadow: 67, 56, 202;
+}
+
+.section {
+  scroll-margin-top: 100px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 200;
+  padding: 8px 16px;
+  background: #fff;
+  border: 2px solid var(--theme-color);
+  border-radius: 8px;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  .section {
+    scroll-margin-top: 160px;
+  }
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin: 24px 0 12px;
+}
+
+.hero-actions .hero-primary {
+  background: #fff;
+  color: #3730a3;
+  margin: 0;
+}
+
+.hero-actions .hero-primary:hover {
+  background: #e0e7ff;
+}
+
+.hero-secondary {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hero-actions a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+
+.app-page header .hero-note {
+  font-size: 0.85rem;
+}
+
+.faq {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 18px 0;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #202124;
+}
+
+.faq summary:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 4px;
+}
+
+.faq p {
+  margin: 12px 0 0;
+}
